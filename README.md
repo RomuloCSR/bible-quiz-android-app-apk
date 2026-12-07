@@ -81,10 +81,10 @@ wsl -e sh -c "python3 -B ferramentas/gerar_dados.py && python3 -B ferramentas/co
 wsl -e bash android/montar-apk.sh
 ```
 
-The check must say `RESULTADO: OK, iguais`. The APK goes to `release-1.0\BibleQuiz.apk` (outside git), signed with the
+The check must say `RESULTADO: OK, iguais`. The APK goes to `release-1.1\BibleQuiz.apk` (outside git), signed with the
 Android SDK debug key of the build machine, and the script shows the signature, the package data, the permissions and the SHA-256.
 
-App ID `br.app.biblialivre.biblequiz`, version 1.0 (code 1), Android 7 or newer, no permissions.
+App ID `br.app.biblialivre.biblequiz`, version 1.1 (code 2), Android 7 or newer, no permissions.
 
 ## License
 

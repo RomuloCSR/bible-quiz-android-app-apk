@@ -12,7 +12,7 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 
 /**
- * Bible Quiz 1.0: one screen, a WebView that opens the quiz screen
+ * Bible Quiz 1.1: one screen, a WebView that opens the quiz screen
  * (assets/ui/index.html, copied from app/ui at build time). No internet.
  * Same structure as the Quiz Biblico app.
  * - JavaScript and DOM storage on (localStorage keeps the progress, the color and the mode).
