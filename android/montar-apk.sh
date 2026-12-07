@@ -1,5 +1,5 @@
 #!/bin/bash
-# Bible Quiz for Android 1.0: builds the APK in WSL Ubuntu, in a copy at ~/kc-bible-quiz-android-app-apk
+# Bible Quiz for Android 1.1: builds the APK in WSL Ubuntu, in a copy at ~/kc-bible-quiz-android-app-apk
 # (the build stays out of the Windows folder). Signing: the same way as Quiz Biblico and
 # Biblia Traduzida (default Android SDK debug key of this machine, in ~/.android).
 # The version (versionName/versionCode) is in android/app/build.gradle.kts.
@@ -9,7 +9,7 @@ set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"  # raiz deste repositorio, onde quer que esteja
 ORIGEM="$RAIZ"
 COPIA="$HOME/kc-bible-quiz-android-app-apk"
-SAIDA="$RAIZ/${1:-release-1.0}"
+SAIDA="$RAIZ/${1:-release-1.1}"
 NOME="${2:-BibleQuiz.apk}"
 SDK="$HOME/android-sdk"
 
